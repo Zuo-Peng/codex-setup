@@ -1,22 +1,17 @@
 # codex-setup
 
-Codex CLI 一键配置脚本(macOS / Linux / Windows)。
+**已迁移。** GoGoCode 的 Codex CLI 一键配置脚本现在由我们自己的服务器提供:
 
-运行后按提示粘贴 API Key 即可,脚本会自动写好 `config.toml` 和 `auth.json`。
-未安装 Codex CLI 时会提示安装(`npm install -g @openai/codex`)。
-
-## macOS / Linux
+macOS / Linux / Git Bash:
 
 ```bash
-curl -fsSL https://cdn.jsdelivr.net/gh/Zuo-Peng/codex-setup@main/codex-setup.sh | bash
+curl -fsSL https://api.gogocode.net/setup/codex.sh | bash
 ```
 
-配置写入 `~/.codex/`。Windows 用户在 **Git Bash** 里也可用这条(同样写入 `C:\Users\<你>\.codex\`)。
-
-## Windows(PowerShell)
+Windows(PowerShell):
 
 ```powershell
-irm https://cdn.jsdelivr.net/gh/Zuo-Peng/codex-setup@main/codex-setup.ps1 | iex
+irm https://api.gogocode.net/setup/codex.ps1 | iex
 ```
 
-配置写入 `%USERPROFILE%\.codex\`。若 `irm | iex` 拉取异常,可改用 `iwr -useb <url> | iex`。
+本仓库里的 `codex-setup.sh` / `codex-setup.ps1` 只做转发,旧命令仍然可用。
